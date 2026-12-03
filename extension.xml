@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="openpa_sensor">
+    <metadata>
+        <name>openpa_sensor</name>
+        <version>7.1.4</version>
+        <status>community</status>
+        <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/openpa_sensor</info_url>
+    </metadata>
+</extension>

@@ -142,3 +142,4 @@ Nel definire le strategie per l’evoluzione e la manutenzione del progetto, si 
 * Assicurare la **continua verifica dei parametri di funzionamento**, come, ad esempio, il monitoraggio del software (errori, richieste, latenza), audit periodici per garantirne la sicurezza, ecc.
 * Predisporre tutte le **procedure necessarie per evitare il lock-in**, mantenendo aperta la possibilità di passare da un fornitore a un altro. L’utilizzo di diversi fornitori per la realizzazione, il mantenimento e il lancio del prodotto garantisce generalmente una migliore capacità di migrazione ad altro fornitore.
 
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
